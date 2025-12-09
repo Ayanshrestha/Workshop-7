@@ -1,0 +1,23 @@
+﻿@page "/profile"
+@code
+
+<h2>Student Profile</h2>
+
+
+<div style="display:flex; gap:16px; align-items:center;">
+    <img src="@photoPath" alt="Student Photo" style="width:140px; height:140px; object-fit:cover; border-radius:8px;"
+         onerror="this.onerror=null; this.src='https://via.placeholder.com/140?text=Student';" />
+    <div>
+        <h3>@studentName</h3>
+        <p><strong>Course:</strong> @courseName</p>
+        <p><strong>Batch:</strong> @batchYear</p>
+    </div>
+</div>
+
+@code {
+    // using simple variables as the workshop asked
+    private string photoPath = "images/student1.png"; // or use online link if local file missing
+    private string studentName = "Ayan";
+    private string courseName = "iic";
+    private string batchYear = "2025";
+}

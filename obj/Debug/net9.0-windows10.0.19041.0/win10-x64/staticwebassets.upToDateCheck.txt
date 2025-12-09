@@ -1,0 +1,10 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\images\college (1).png
+wwwroot\images\student1.png
+wwwroot\index.html
+C:\Workshop7\wwwroot\css\app.css
+C:\Workshop7\wwwroot\css\bootstrap\bootstrap.min.css
+C:\Workshop7\wwwroot\css\bootstrap\bootstrap.min.css.map
+C:\Workshop7\wwwroot\index.html
